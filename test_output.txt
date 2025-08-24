@@ -1,0 +1,15 @@
+=== Starting Import Test ===
+Python version: 3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]
+Executable: C:\Users\Abhishek Singh\CascadeProjects\intern-2025-q4\venv\Scripts\python.exe
+Current directory: C:\Users\Abhishek Singh\CascadeProjects\intern-2025-q4
+[OK] pytest: 8.4.1
+[OK] openai: 1.101.0
+[OK] pydantic: 2.5.0
+[OK] structlog: 23.2.0
+
+=== Checking Project Structure ===
+src directory exists: True
+main.py exists: True
+First line of main.py: import os
+
+=== Test Complete ===
